@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="img/logo.png" type="image/png" />
+    <title>Study Planner - Neuer Plan</title>
+  </head>
+
+  <body>
+    <!-- header -->
+    <header>
+      <h1>Neuer Plan</h1>
+    </header>
+
+    <!-- navigation -->
+    <nav>
+      <a href="index.html">Liste der Semesterpläne</a><b> | </b>
+      <a href="plan.html">Details zum Semesterplan</a><b> | </b>
+      <a href="kurs.html">Details zum Kurs</a><b> | </b>
+      <a href="plan-neu-schritt1.html">Neuer Semesterplan</a>1</a><b> | </b>
+      <a href="plan-neu-schritt2.html">Neuer Semesterplan 2</a>
+    </nav>
+
+    <main>
+      <form action="plan-neu-schritt1.html" method="post">
+        <fieldset>
+          <legend>Semesterplan konfigurieren</legend>
+          <p>
+            <label>
+              Name des Plans:
+              <input
+                autofocus
+                required
+                type="text"
+                name="planname"
+                maxlength="150"
+                size="70"
+                pattern="[A-Za-z0-9\-]+"
+                placeholder="z.B. Ein-Plan-WiSe-26-27"
+              /><br />
+            </label>
+            <label>
+              Semester:
+              <input type="radio" name="semester" value="WiSe" checked />
+              Wintersemester
+              <input type="radio" name="semester" value="SoSe" />
+              Sommersemester </label
+            ><br />
+            <label>
+              Jahr:
+              <input
+                required
+                name="number"
+                min="1900"
+                max="2099"
+                value="2026"
+                size="4"
+              />
+            </label>
+            <br />
+            <label>
+              Kurse:<br />
+              <input type="checkbox" name="kurse" value="SWT1" />
+              Softwaretechnik 1
+              <input type="checkbox" name="kurse" value="MafI1" /> Mathematik
+              für Informatik 1
+              <input type="checkbox" name="kurse" value="MafI2" /> Mathematik
+              für Informatik 2
+              <input type="checkbox" name="kurse" value="MafI3" /> Mathematik
+              für Informatik 3
+              <input type="checkbox" name="kurse" value="MafI4" /> Mathematik
+              für Informatik 4
+              <input type="checkbox" name="kurse" value="TI" /> Theoretische
+              Informatik<br />
+              <input type="checkbox" name="kurse" value="AuP" /> Algorithmen und
+              Programmierung
+              <input type="checkbox" name="kurse" value="RuB1" />
+              Rechnerstrukturen und Betriebssysteme 1
+              <input type="checkbox" name="kurse" value="RuB2" />
+              Rechnerstrukturen und Betriebssysteme 2
+              <input type="checkbox" name="kurse" value="MCI" /> Mensch Computer
+              Interaktion
+              <input type="checkbox" name="kurse" value="Web-Tech" />
+              Web-Technologien<br />
+              <input type="checkbox" name="kurse" value="PK1" /> Programmierkurs
+              1
+              <input type="checkbox" name="kurse" value="PK2" /> Programmierkurs
+              2 <input type="checkbox" name="kurse" value="DB1" /> Datenbanken 1
+              <input type="checkbox" name="kurse" value="DB2" /> Datenbanken 2
+              <input type="checkbox" name="kurse" value="IuG" /> Informatik und
+              Gesellschaft
+            </label>
+          </p>
+        </fieldset>
+        <p><input type="submit" value="Absenden" /></p>
+      </form>
+    </main>
+
+    <!-- article -->
+    <article>
+      <h2>Aktuelle Meldungen</h2>
+      <ul>
+        <li>
+          05.11.2026: Die Vorlesung zu "Web-Technologien" findet am kommenden
+          Dienstag abweichend in der Westfalenhalle 1 statt.
+        </li>
+        <li>
+          19.10.2026: Die Veranstaltung "Datenbanken 1" muss in dieser Woche
+          leider krankheitsbedingt entfallen.
+        </li>
+      </ul>
+    </article>
+
+    <!-- footer -->
+    <footer>&copy; 2026 by Helin, Laura, Robert</footer>
+  </body>
+</html>
