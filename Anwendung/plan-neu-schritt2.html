@@ -1,99 +1,147 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="de">
   <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="img/logo.png" type="image/png" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/logo.png" type="image/png">
     <title>Study Planner - Neuer Plan</title>
   </head>
 
   <body>
     <!-- header -->
     <header>
-      <img src="img/logo.png"" alt="Logo" width="60" height="60">
+      <img src="img/logo.png" alt="Study Planner Logo" width="60" height="60">
       <h1>Neuer Plan</h1>
     </header>
 
     <!-- navigation -->
     <nav>
-      <a href="index.html">Liste der Semesterpläne</a><b> | </b>
-      <a href="plan.html">Details zum Semesterplan</a><b> | </b>
-      <a href="kurs.html">Details zum Kurs</a><b> | </b>
-      <a href="plan-neu-schritt1.html">Neuer Semesterplan</a>1</a><b> | </b>
+      <a href="index.html">Liste der Semesterpläne</a> |
+      <a href="plan.html">Details zum Semesterplan</a> |
+      <a href="kurs.html">Details zum Kurs</a> |
+      <a href="plan-neu-schritt1.html">Neuer Semesterplan 1</a> |
       <a href="plan-neu-schritt2.html">Neuer Semesterplan 2</a>
     </nav>
 
     <main>
-      <form action="https://edu.inf.fh-dortmund.de/planService/testCreatePlan.php" method="post">
+      <form action="https://edu.inf.fh-dortmund.de/planService/testCreatePlan.php"
+            method="post">
+
         <fieldset>
           <legend>Semesterplan konfigurieren</legend>
+
           <p>
-            <label>
-              Name des Plans:
-              <input
-                autofocus
-                required
-                type="text"
-                name="name"
-                maxlength="150"
-                size="70"
-                pattern="[A-Za-z0-9\-]+"
-                placeholder="z.B. Ein-Plan-WiSe-26-27"
-              /><br />
-            </label>
-            <label>
-              Semester:
-              <input type="radio" name="semester" value="Wintersemester" checked />
-              Wintersemester
-              <input type="radio" name="semester" value="Sommersemester" />
-              Sommersemester </label
-            ><br />
-            <label>
-              Jahr:
-              <input
-                required
-                name="jahr"
-                min="1900"
-                max="2099"
-                value="2026"
-                size="4"
-              />
-            </label>
-            <br />
-            <label>
-              Kurse:<br />
-              <input type="checkbox" name="kurse" value="SWT1" />
-              Softwaretechnik 1
-              <input type="checkbox" name="kurse" value="MafI1" /> Mathematik
-              für Informatik 1
-              <input type="checkbox" name="kurse" value="MafI2" /> Mathematik
-              für Informatik 2
-              <input type="checkbox" name="kurse" value="MafI3" /> Mathematik
-              für Informatik 3
-              <input type="checkbox" name="kurse" value="MafI4" /> Mathematik
-              für Informatik 4
-              <input type="checkbox" name="kurse" value="TI" /> Theoretische
-              Informatik<br />
-              <input type="checkbox" name="kurse" value="AuP" /> Algorithmen und
-              Programmierung
-              <input type="checkbox" name="kurse" value="RuB1" />
-              Rechnerstrukturen und Betriebssysteme 1
-              <input type="checkbox" name="kurse" value="RuB2" />
-              Rechnerstrukturen und Betriebssysteme 2
-              <input type="checkbox" name="kurse" value="MCI" /> Mensch Computer
-              Interaktion
-              <input type="checkbox" name="kurse" value="Web-Tech" />
-              Web-Technologien<br />
-              <input type="checkbox" name="kurse" value="PK1" /> Programmierkurs
-              1
-              <input type="checkbox" name="kurse" value="PK2" /> Programmierkurs
-              2 <input type="checkbox" name="kurse" value="DB1" /> Datenbanken 1
-              <input type="checkbox" name="kurse" value="DB2" /> Datenbanken 2
-              <input type="checkbox" name="kurse" value="IuG" /> Informatik und
-              Gesellschaft
-            </label>
+            <label for="name">Name des Plans:</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              maxlength="150"
+              size="70"
+              pattern="[A-Za-z0-9\-]+"
+              placeholder="z. B. Ein-Plan-WiSe-26-27"
+              title="Nur Buchstaben, Zahlen und Bindestriche erlaubt"
+              autofocus
+              required
+            >
           </p>
+
+          <fieldset>
+            <legend>Semester</legend>
+
+            <input
+              type="radio"
+              id="wintersemester"
+              name="semester"
+              value="Wintersemester"
+              checked
+            >
+            <label for="wintersemester">Wintersemester</label>
+
+            <input
+              type="radio"
+              id="sommersemester"
+              name="semester"
+              value="Sommersemester"
+            >
+            <label for="sommersemester">Sommersemester</label>
+          </fieldset>
+
+          <p>
+            <label for="jahr">Jahr:</label>
+            <input
+              type="number"
+              id="jahr"
+              name="jahr"
+              min="1900"
+              max="2099"
+              value="2026"
+              required
+            >
+          </p>
+
+          <fieldset>
+            <legend>Kurse</legend>
+
+            <input type="checkbox" id="swt1" name="kurse" value="SWT1">
+            <label for="swt1">Softwaretechnik 1</label>
+
+            <input type="checkbox" id="mafi1" name="kurse" value="MafI1">
+            <label for="mafi1">Mathematik für Informatik 1</label>
+
+            <input type="checkbox" id="mafi2" name="kurse" value="MafI2">
+            <label for="mafi2">Mathematik für Informatik 2</label>
+
+            <input type="checkbox" id="mafi3" name="kurse" value="MafI3">
+            <label for="mafi3">Mathematik für Informatik 3</label>
+
+            <input type="checkbox" id="mafi4" name="kurse" value="MafI4">
+            <label for="mafi4">Mathematik für Informatik 4</label>
+
+            <input type="checkbox" id="ti" name="kurse" value="TI">
+            <label for="ti">Theoretische Informatik</label>
+
+            <br>
+
+            <input type="checkbox" id="aup" name="kurse" value="AuP">
+            <label for="aup">Algorithmen und Programmierung</label>
+
+            <input type="checkbox" id="rub1" name="kurse" value="RuB1">
+            <label for="rub1">Rechnerstrukturen und Betriebssysteme 1</label>
+
+            <input type="checkbox" id="rub2" name="kurse" value="RuB2">
+            <label for="rub2">Rechnerstrukturen und Betriebssysteme 2</label>
+
+            <input type="checkbox" id="mci" name="kurse" value="MCI">
+            <label for="mci">Mensch Computer Interaktion</label>
+
+            <input type="checkbox" id="webtech" name="kurse" value="Web-Tech">
+            <label for="webtech">Web-Technologien</label>
+
+            <br>
+
+            <input type="checkbox" id="pk1" name="kurse" value="PK1">
+            <label for="pk1">Programmierkurs 1</label>
+
+            <input type="checkbox" id="pk2" name="kurse" value="PK2">
+            <label for="pk2">Programmierkurs 2</label>
+
+            <input type="checkbox" id="db1" name="kurse" value="DB1">
+            <label for="db1">Datenbanken 1</label>
+
+            <input type="checkbox" id="db2" name="kurse" value="DB2">
+            <label for="db2">Datenbanken 2</label>
+
+            <input type="checkbox" id="iug" name="kurse" value="IuG">
+            <label for="iug">Informatik und Gesellschaft</label>
+
+          </fieldset>
         </fieldset>
-        <p><input type="submit" value="Absenden" /></p>
+
+        <p>
+          <button type="submit">Absenden</button>
+        </p>
+
       </form>
     </main>
 
@@ -102,17 +150,21 @@
       <h2>Aktuelle Meldungen</h2>
       <ul>
         <li>
-          05.11.2026: Die Vorlesung zu "Web-Technologien" findet am kommenden
+          <time datetime="2026-11-05">05.11.2026</time>:
+          Die Vorlesung zu "Web-Technologien" findet am kommenden
           Dienstag abweichend in der Westfalenhalle 1 statt.
         </li>
         <li>
-          19.10.2026: Die Veranstaltung "Datenbanken 1" muss in dieser Woche
+          <time datetime="2026-10-19">19.10.2026</time>:
+          Die Veranstaltung "Datenbanken 1" muss in dieser Woche
           leider krankheitsbedingt entfallen.
         </li>
       </ul>
     </article>
 
     <!-- footer -->
-    <footer>&copy; 2026 by Helin, Laura, Robert</footer>
+    <footer>
+      &copy; 2026 by Helin, Laura, Robert
+    </footer>
   </body>
 </html>

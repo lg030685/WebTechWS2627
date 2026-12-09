@@ -1,24 +1,25 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="de">
   <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="img/logo.png" type="image/png" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/logo.png" type="image/png">
     <title>Study Planner - Neuer Plan</title>
   </head>
 
   <body>
     <!-- header -->
     <header>
-      <img src="img/logo.png"" alt="Logo" width="60" height="60">
+      <img src="img/logo.png" alt="Study Planner Logo" width="60" height="60">
       <h1>Neuer Plan</h1>
     </header>
 
     <!-- navigation -->
     <nav>
-      <a href="index.html">Liste der Semesterpläne</a><b> | </b>
-      <a href="plan.html">Details zum Semesterplan</a><b> | </b>
-      <a href="kurs.html">Details zum Kurs</a><b> | </b>
-      <a href="plan-neu-schritt1.html">Neuer Semesterplan 1</a><b> | </b>
+      <a href="index.html">Liste der Semesterpläne</a> |
+      <a href="plan.html">Details zum Semesterplan</a> |
+      <a href="kurs.html">Details zum Kurs</a> |
+      <a href="plan-neu-schritt1.html">Neuer Semesterplan 1</a> |
       <a href="plan-neu-schritt2.html">Neuer Semesterplan 2</a>
     </nav>
 
@@ -26,53 +27,70 @@
       <form action="plan-neu-schritt2.html" method="post">
         <fieldset>
           <legend>Studiengang wählen</legend>
+
           <p>
-            <label>
-              Studiengang:
-              <select name="studiengang">
-                <option value="INPBPI">
-                  Informatik - VR Praktische Informatik (StgPO 2026)
-                </option>
-                <option value="INPBPI2019">
-                  Informatik - VR Praktische Informatik (StgPO 2019)
-                </option>
-                <option value="INPBDS">
-                  Informatik - VR Data Science (StgPO 2026)
-                </option>
-                <option value="INPBDS2019">
-                  Informatik - VR Data Science (StgPO 2019)
-                </option>
-                <option value="INPBES">
-                  Informatik - VR Eingebettete Systeme (StgPO 2026)
-                </option>
-                <option value="INPBTI">
-                  Informatik - VR Technische Informatik (StgPO 2019)
-                </option>
-                <option value="INDBST">
-                  Informatik Dual - VR Softwaretechnik (StgPO 2022)
-                </option>
-                <option value="INDBNS">
-                  Informatik Dual - VR Netztechnik und Systemintegration (StgPO
-                  2022)
-                </option>
-                <option value="INDBDM">
-                  Informatik Dual - VR Digitalisierungsmanagement (StgPO 2022)
-                </option>
-                <option value="MIPB">
-                  Medizinische Informatik (StgPO 2026)
-                </option>
-                <option value="MIPB2019">
-                  Medizinische Informatik (StgPO 2019)
-                </option>
-                <option value="MIDB">
-                  Medizinische Informatik Dual (StgPO 2021)
-                </option>
-                <option value="WIPB">Wirtschaftsinformatik (StgPO 2018)</option>
-              </select>
-            </label>
+            <label for="studiengang">Studiengang:</label>
+
+            <select id="studiengang" name="studiengang">
+              <option value="INPBPI">
+                Informatik - VR Praktische Informatik (StgPO 2026)
+              </option>
+
+              <option value="INPBPI2019">
+                Informatik - VR Praktische Informatik (StgPO 2019)
+              </option>
+
+              <option value="INPBDS">
+                Informatik - VR Data Science (StgPO 2026)
+              </option>
+
+              <option value="INPBDS2019">
+                Informatik - VR Data Science (StgPO 2019)
+              </option>
+
+              <option value="INPBES">
+                Informatik - VR Eingebettete Systeme (StgPO 2026)
+              </option>
+
+              <option value="INPBTI">
+                Informatik - VR Technische Informatik (StgPO 2019)
+              </option>
+
+              <option value="INDBST">
+                Informatik Dual - VR Softwaretechnik (StgPO 2022)
+              </option>
+
+              <option value="INDBNS">
+                Informatik Dual - VR Netztechnik und Systemintegration
+                (StgPO 2022)
+              </option>
+
+              <option value="INDBDM">
+                Informatik Dual - VR Digitalisierungsmanagement (StgPO 2022)
+              </option>
+
+              <option value="MIPB">
+                Medizinische Informatik (StgPO 2026)
+              </option>
+
+              <option value="MIPB2019">
+                Medizinische Informatik (StgPO 2019)
+              </option>
+
+              <option value="MIDB">
+                Medizinische Informatik Dual (StgPO 2021)
+              </option>
+
+              <option value="WIPB">
+                Wirtschaftsinformatik (StgPO 2018)
+              </option>
+            </select>
           </p>
-          <p><input type="submit" value="Weiter" /></p>
         </fieldset>
+
+        <p>
+          <button type="submit">Weiter</button>
+        </p>
       </form>
     </main>
 
@@ -81,17 +99,21 @@
       <h2>Aktuelle Meldungen</h2>
       <ul>
         <li>
-          05.11.2026: Die Vorlesung zu "Web-Technologien" findet am kommenden
+          <time datetime="2026-11-05">05.11.2026</time>:
+          Die Vorlesung zu "Web-Technologien" findet am kommenden
           Dienstag abweichend in der Westfalenhalle 1 statt.
         </li>
         <li>
-          19.10.2026: Die Veranstaltung "Datenbanken 1" muss in dieser Woche
+          <time datetime="2026-10-19">19.10.2026</time>:
+          Die Veranstaltung "Datenbanken 1" muss in dieser Woche
           leider krankheitsbedingt entfallen.
         </li>
       </ul>
     </article>
 
     <!-- footer -->
-    <footer>&copy; 2026 by Helin, Laura, Robert</footer>
+    <footer>
+      &copy; 2026 by Helin, Laura, Robert
+    </footer>
   </body>
 </html>
