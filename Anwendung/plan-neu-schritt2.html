@@ -9,6 +9,7 @@
   <body>
     <!-- header -->
     <header>
+      <img src="img/logo.png"" alt="Logo" width="60" height="60">
       <h1>Neuer Plan</h1>
     </header>
 
@@ -22,7 +23,7 @@
     </nav>
 
     <main>
-      <form action="plan-neu-schritt1.html" method="post">
+      <form action="https://edu.inf.fh-dortmund.de/planService/testCreatePlan.php" method="post">
         <fieldset>
           <legend>Semesterplan konfigurieren</legend>
           <p>
@@ -32,7 +33,7 @@
                 autofocus
                 required
                 type="text"
-                name="planname"
+                name="name"
                 maxlength="150"
                 size="70"
                 pattern="[A-Za-z0-9\-]+"
@@ -41,16 +42,16 @@
             </label>
             <label>
               Semester:
-              <input type="radio" name="semester" value="WiSe" checked />
+              <input type="radio" name="semester" value="Wintersemester" checked />
               Wintersemester
-              <input type="radio" name="semester" value="SoSe" />
+              <input type="radio" name="semester" value="Sommersemester" />
               Sommersemester </label
             ><br />
             <label>
               Jahr:
               <input
                 required
-                name="number"
+                name="jahr"
                 min="1900"
                 max="2099"
                 value="2026"
